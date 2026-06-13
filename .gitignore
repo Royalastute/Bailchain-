@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.vercel/
+bailchain/out/
+bailchain/cache/
+bailchain/broadcast/
+bailchain/lib/
+bailchain-frontend/node_modules/
+.env
+*.env
+.DS_Store
